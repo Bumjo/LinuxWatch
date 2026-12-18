@@ -1,0 +1,5 @@
+{"time":"2026-12-18T01:00:00+00:00","host":"demo-linux","program":"linux-watch","event":"started","interval_s":60,"samples":3,"margin_pct":5,"thresholds_pct":{"cpu":90,"memory":90,"disk:C:\\":85},"additional_rules":["mount:/data","io:sda"]}
+{"time":"2026-12-18T01:01:00+00:00","host":"demo-linux","program":"linux-watch","event":"alert","metric":"mount:/data","issues":["missing"],"source":null,"expected_source":"/dev/sda1","read_only":null}
+{"time":"2026-12-18T01:03:00+00:00","host":"demo-linux","program":"linux-watch","event":"alert","metric":"io:sda","read_ms":40.0,"write_ms":null,"reads":10,"writes":0,"io_some_avg60":10.0,"latency_limit_ms":30,"pressure_limit_pct":5}
+{"time":"2026-12-18T01:04:00+00:00","host":"demo-linux","program":"linux-watch","event":"recovery","metric":"mount:/data","issues":[],"source":"/dev/sda1","expected_source":"/dev/sda1","read_only":false}
+{"time":"2026-12-18T01:06:00+00:00","host":"demo-linux","program":"linux-watch","event":"recovery","metric":"io:sda","read_ms":2.0,"write_ms":null,"reads":10,"writes":0,"io_some_avg60":0.0,"latency_limit_ms":30,"pressure_limit_pct":5}

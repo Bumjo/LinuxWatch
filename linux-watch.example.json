@@ -1,0 +1,8 @@
+{
+  "mounts": [{"path": "/data", "source": "/dev/mapper/vg-data"}],
+  "devices": [{"name": "nvme0n1", "latency_ms": 30, "pressure_pct": 5, "min_ios": 10}],
+  "services": [{"path": "/system.slice/example.service", "pressure_pct": 5}],
+  "load": {"per_cpu": 1, "pressure_pct": 5},
+  "sysctl": {"net.ipv4.ip_forward": 0},
+  "conntrack_pct": 85
+}
